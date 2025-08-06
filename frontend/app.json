@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "AI Voice Shipment Project",
+    "slug": "ai-voice-shipment-project",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/ups-logo.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/ups-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/ups-logo.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/ups-logo.png"
+    }
+  }
+} 
